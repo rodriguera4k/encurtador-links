@@ -2,6 +2,8 @@
 
 Cria links curtos e mostra quantos cliques cada um recebeu por dia. Não precisa de cadastro: os links ficam ligados ao navegador de quem criou.
 
+**[Testar o site](https://encurtador-links-xi.vercel.app)**
+
 ![Cliques por dia de um link](docs/cliques.jpg)
 
 Os números da imagem são fictícios.

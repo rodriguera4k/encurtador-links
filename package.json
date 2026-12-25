@@ -1,0 +1,34 @@
+{
+  "name": "encurtador-links",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Rodrigo Granzotto",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "banco": "node --env-file-if-exists=.env banco/criar.js",
+    "tipos": "next typegen && tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "5.9",
+    "vitest": "^4.1.12"
+  }
+}
